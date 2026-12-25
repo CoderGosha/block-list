@@ -89,3 +89,45 @@ chatgpt.com
 openai.com
 oaistatic.com
 oaiusercontent.com
+
+// Gradle, hosting and developer tools
+services.gradle.org
+downloads.gradle.org
+luxhost.cc
+orbstack.dev
+ip.net.coffee
+hosthatch.com
+ollama.ai
+cloudflarestorage.com
+daily-cloudcode-pa.googleapis.com
+cloudcode-pa.googleapis.com
+aicode.googleapis.com
+
+// Gemini
+gemini.google.com
+gemini.google
+gemini.app.google
+gemini.gstatic.com
+gemini.googleusercontent.com
+geminiweb-pa.clients6.google.com
+geminiweb-pa.googleapis.com
+gemini-pa.googleapis.com
+generativelanguage.googleapis.com
+robinfrontend-pa.googleapis.com
+webchannel-robinfrontend-pa.googleapis.com
+
+// Claude / Anthropic
+ant.dev
+anthropic.team
+antspace.dev
+chatbotclaude.com
+clau.de
+claude.dev
+claude.new
+claude.site
+claudeacademy.com
+claudemcpclient.com
+claudepages.dev
+claudestudio.com
+http-intake.logs.us5.datadoghq.com
+servd-anthropic-website.b-cdn.net
