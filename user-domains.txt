@@ -79,6 +79,12 @@ repo1.maven.org
 plugins.gradle.org
 plugins-artifacts.gradle.org
 
+speech.googleapis.com
+businessaicode.googleapis.com
+oauth2.googleapis.com
+antigravity.google
+play.googleapis.com
+
 chatgpt.com
 openai.com
 oaistatic.com
